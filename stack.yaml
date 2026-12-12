@@ -26,7 +26,7 @@ extra-deps:
 - typst-symbols-0.3
 - zip-archive-0.5
 - git: https://github.com/jgm/doclayout.git
-  commit: ffec40296d74dc8841a9bd1520cf57a7e2a61eb5
+  commit: cbd42d27d38ffcff3731bc2a1c9e4a255f6b0cd2
 - asciidoc-0.1.1.1
 - yamlet-1.0.0.1
 - yamlet-aeson-1.0.0.1
@@ -41,7 +41,7 @@ extra-deps:
 - git: https://github.com/jgm/texmath.git
   commit: e28ac2411c2fc9190b96ca1439b5295f99b04b05
 - git: https://github.com/jgm/commonmark-hs.git
-  commit: 903b8fe1cb9b0dc185792f3cdd698ba3b37be478
+  commit: 1e3a5af515f93085e7bda7b7996f28648c563f1d
   subdirs: [commonmark, commonmark-extensions, commonmark-pandoc]
 - git: https://github.com/pandoc/pandoc-lua-marshal.git
   commit: e191efd22f33bc57b8a2ab5831b95987fcce3a6f
